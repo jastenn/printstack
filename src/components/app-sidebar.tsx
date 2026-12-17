@@ -17,11 +17,6 @@ let menuItems = [
         icon: MonitorIcon,
     },
     {
-        title: "Print Studio",
-        href: "/studio",
-        icon: ApertureIcon,
-    },
-    {
         title: "Job Orders",
         href: "/job-orders",
         icon: PackagePlusIcon,
@@ -39,12 +34,11 @@ let menuItems = [
 ]
 export function AppSidebar() {
   return (
-    <Sidebar>
+    <Sidebar variant="inset">
       <SidebarHeader>
         <SidebarMenu>
           <SidebarMenuItem>
             <SidebarMenuButton
-              asChild
               className="data-[slot=sidebar-menu-button]:p-1.5!"
             >
               <a href="#">
